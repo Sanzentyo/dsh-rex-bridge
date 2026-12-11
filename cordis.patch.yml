@@ -1,0 +1,4 @@
+- insert:
+    # Rex interop tools. A profile that must not drive Rex disables this row by id.
+    - id: rex-bridge
+      name: dsh-rex-bridge

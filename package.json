@@ -1,0 +1,21 @@
+{
+  "name": "dsh-rex-bridge",
+  "version": "0.1.0",
+  "description": "Rex interop tools for DeepSeek Harness: list hosts and sessions, run commands in Rex panes, and read or type into them",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "^0.2.3-alpha.4"
+  }
+}
